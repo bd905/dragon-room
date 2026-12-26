@@ -1,0 +1,1 @@
+{"name":"dragon-room","version":"1.0.0","description":"跟随 Windows ChatGPT 主窗口显示可换装的半身龙娘，点击查看 Codex 剩余额度和本地语录。","mcpServers":"./.mcp.json","interface":{"displayName":"龙娘小站","shortDescription":"六款龙娘 · 额度与语录","category":"Productivity","brandColor":"#7152B0","capabilities":["Interactive"],"defaultPrompt":["查看龙娘小站的剩余额度"]}}

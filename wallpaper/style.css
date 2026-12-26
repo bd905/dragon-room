@@ -1,0 +1,20 @@
+*{box-sizing:border-box;user-select:none}
+body{background:#16223b;overflow:hidden;margin:0;color:white;font:16px "Microsoft YaHei UI",sans-serif}
+#world,#world img,canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#world img{object-fit:cover;object-position:var(--focus,70%) center;opacity:0;transition:opacity 1.6s}
+#world img.on{opacity:1}
+#clock{position:absolute;left:50%;top:8%;transform:translateX(-50%);text-align:center;text-shadow:0 2px 15px #13213b99;white-space:nowrap}
+#clock:before{content:"";position:absolute;inset:-53% -67%;z-index:-1;background:radial-gradient(ellipse,#10244699 0%,#1024465c 33%,transparent 70%);pointer-events:none}
+#clock time,#date{text-shadow:0 1px 4px #102446aa,0 2px 14px #10244666}
+time{display:block;font:300 clamp(52px,8vw,160px)/1.12 "Segoe UI Light","Segoe UI",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.025em}
+#date{font-size:clamp(14px,1.3vw,30px);letter-spacing:.15em}
+button{border:0;border-radius:40px;color:inherit;font:inherit;cursor:pointer;padding:.4em .75em;background:#ffffff29}
+#forecast{margin-top:1.1em;letter-spacing:.08em;background:#16253b66;border:1px solid #ffffff60;font-size:clamp(12px,.95vw,20px);padding:.45em 1.1em}
+#pet{position:absolute;cursor:pointer;background:transparent;border:0;border-radius:46%;padding:0;outline-offset:2px} #pet:focus-visible{outline:2px dashed white} aside{animation:hello .24s ease-out} @keyframes hello{from{opacity:0;transform:translateY(7px) scale(.97)}}
+
+
+aside{position:absolute;width:min(288px,94vw);background:#fffcfff5;border:2px solid #c7b6ef;color:#483f60;border-radius:23px;box-shadow:0 6px 22px #28204830;padding:16px}
+aside p{margin:0 0 12px;text-align:center;font-size:15px;line-height:1.6}
+nav{display:flex;justify-content:center;gap:6px}nav button{font-size:13px;background:#efebff}nav button:hover{background:#dcd4ff}
+
+

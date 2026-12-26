@@ -1,0 +1,129 @@
+{
+  "title": "龙娘小站 · 四时",
+  "type": "web",
+  "file": "index.html",
+  "preview": "角色/冬日龙娘.png",
+  "description": "六套衣装、二十四幅场景与五种动态天气。点击画面中的龙娘换装、切换天气或听语录。",
+  "general": {
+    "properties": {
+      "costume": {
+        "type": "combo",
+        "text": "龙娘衣装",
+        "order": 0,
+        "value": "-1",
+        "options": [
+          {
+            "label": "记住上次选择",
+            "value": "-1"
+          },
+          {
+            "label": "白龙娘",
+            "value": "0"
+          },
+          {
+            "label": "工科龙娘",
+            "value": "1"
+          },
+          {
+            "label": "冬日龙娘",
+            "value": "2"
+          },
+          {
+            "label": "科研龙娘",
+            "value": "3"
+          },
+          {
+            "label": "黑龙娘",
+            "value": "4"
+          },
+          {
+            "label": "白金圣龙娘",
+            "value": "5"
+          }
+        ]
+      },
+      "hour": {
+        "type": "combo",
+        "text": "时段",
+        "order": 1,
+        "value": "-1",
+        "options": [
+          {
+            "label": "跟随本地时间",
+            "value": "-1"
+          },
+          {
+            "label": "晨曦",
+            "value": "0"
+          },
+          {
+            "label": "白昼",
+            "value": "1"
+          },
+          {
+            "label": "暮色",
+            "value": "2"
+          },
+          {
+            "label": "夜晚",
+            "value": "3"
+          }
+        ]
+      },
+      "weather": {
+        "type": "combo",
+        "text": "天气",
+        "order": 2,
+        "value": "-1",
+        "options": [
+          {
+            "label": "随机变化",
+            "value": "-1"
+          },
+          {
+            "label": "晴光",
+            "value": "0"
+          },
+          {
+            "label": "飘雪",
+            "value": "1"
+          },
+          {
+            "label": "细雨",
+            "value": "2"
+          },
+          {
+            "label": "薄雾",
+            "value": "3"
+          },
+          {
+            "label": "流萤",
+            "value": "4"
+          }
+        ]
+      },
+      "interval": {
+        "order": 3,
+        "text": "随机间隔（分钟）",
+        "type": "slider",
+        "min": 1,
+        "max": 120,
+        "value": 15,
+        "editable": true
+      },
+      "clock": {
+        "order": 4,
+        "text": "显示时钟",
+        "type": "bool",
+        "value": true
+      },
+      "pet": {
+        "order": 5,
+        "text": "开启人物互动",
+        "type": "bool",
+        "value": true
+      }
+    }
+  }
+}
+

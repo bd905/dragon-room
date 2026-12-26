@@ -1,0 +1,16 @@
+# Keep this repository source-only. Only allow the files listed below.
+*
+!*/
+!/.agents/plugins/marketplace.json
+!/dragon-room/.codex-plugin/plugin.json
+!/源码/DragonRoom.cs
+!/源码/Winter.cs
+!/wallpaper/index.html
+!/wallpaper/project.json
+!/wallpaper/style.css
+!/wallpaper/world.js
+!/build.ps1
+!/build-wallpaper.ps1
+!/check-assets.ps1
+!/README.md
+!/.gitignore

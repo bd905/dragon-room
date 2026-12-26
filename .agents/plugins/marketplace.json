@@ -1,0 +1,1 @@
+{"name":"dragon-room-local","interface":{"displayName":"龙娘小站"},"plugins":[{"name":"dragon-room","source":{"source":"local","path":"./dragon-room"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]}
